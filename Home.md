@@ -8,3 +8,5 @@ How to build Pytonium from Soucre and more.
 [Execute Javascript from Python.](https://github.com/Maximilian-Winter/pytonium/wiki/Execute-Javascript-from-Python-Code)
 
 [Complete Example with all Features.](https://github.com/Maximilian-Winter/pytonium/wiki/Complete-Example)
+
+[How to build Pytonium from GitHub Source](https://github.com/Maximilian-Winter/pytonium/wiki/Build-from-GitHub-Source)
