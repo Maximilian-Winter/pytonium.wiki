@@ -1,7 +1,6 @@
 Welcome to the Pytonium wiki!
 
-Here you can find information, about how to use Pytonium.
-How to build Pytonium from Soucre and more.
+Here you can find information, about how to use Pytonium and how to build Pytonium from Soucre and more.
 
 [How to bind Python Functions and Methods to Javascript.](https://github.com/Maximilian-Winter/pytonium/wiki/Bind-Python-Functions-and-Methods-to-Javascript-in-Pytonium)
 
